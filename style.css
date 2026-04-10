@@ -1,0 +1,49 @@
+*{
+    margin-left: 50px;
+    margin-right: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: pink;
+}
+/* Navigation Bar */
+header{
+    background: pink:
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+nav a{
+    color: white;
+    margin: 0 10;
+    text-decoration: none
+}
+/* Hero Section */
+.hero{
+    text-align: center;
+    padding: 50px;
+    background: pink;
+}
+/* Product Grid */
+.hero button{
+    padding: 10px 20px;
+    background: pink:
+    color: white;
+}
+.product{
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+}
+/* footer */
+footer{
+    background: palevioletred:
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
